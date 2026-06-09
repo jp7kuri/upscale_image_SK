@@ -1,0 +1,10 @@
+LICENSE
+README.md
+pyproject.toml
+setup.py
+src/upscale_image_SK.egg-info/PKG-INFO
+src/upscale_image_SK.egg-info/SOURCES.txt
+src/upscale_image_SK.egg-info/dependency_links.txt
+src/upscale_image_SK.egg-info/top_level.txt
+src/upscale_package/__init__.py
+src/upscale_package/upscaling.py

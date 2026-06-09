@@ -1,0 +1,1 @@
+from .upscaling import TextImageProcessor
